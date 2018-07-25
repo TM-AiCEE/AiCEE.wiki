@@ -1,6 +1,8 @@
 Welcome to the AiCEE wiki!
-[] - Reconnect mechanism if crashed.
-[] - rule evaluation improve
+
+todo list
+- [x] Reconnect mechanism if crashed.
+- [x] rule evaluation
 
 connect to game server. 
 
